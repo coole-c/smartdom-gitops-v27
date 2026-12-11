@@ -31,7 +31,7 @@ spec:
       terminationGracePeriodSeconds: 15
       containers:
         - name: alerts
-          image: ghcr.io/coole-c/alerts:broken-tag-test
+          image: ghcr.io/coole-c/alerts:e735208da6c5aacbb901ffdee4192a595efb61e7
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
