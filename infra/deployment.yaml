@@ -31,7 +31,7 @@ spec:
       terminationGracePeriodSeconds: 15
       containers:
         - name: alerts
-          image: ghcr.io/coole-c/alerts:98c9bb4505448ecba3a3195f9a92ced7d9b0e8ad
+          image: ghcr.io/coole-c/alerts:e735208da6c5aacbb901ffdee4192a595efb61e7
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
