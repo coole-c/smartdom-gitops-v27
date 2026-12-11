@@ -9,7 +9,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 PORT = int(os.getenv("PORT", "8107"))
 APP_NAME = os.getenv("APP_NAME", "alerts")
-APP_VERSION = os.getenv("APP_VERSION", "1.0.0")
+APP_VERSION = os.getenv("APP_VERSION", "2.0.0")
 STU_ID = os.getenv("STU_ID", "230241")
 STU_VARIANT = int(os.getenv("STU_VARIANT", "27"))
 ALERT_THRESHOLD_C = os.getenv("ALERT_THRESHOLD_C", "25.5")
@@ -37,7 +37,7 @@ class AlertsHandler(BaseHTTPRequestHandler):
             self._send_json(200, {
                 "service": APP_NAME,
                 "version": APP_VERSION,
-                "message": "SmartHome Alerts Service v1 (GitOps CI/CD)",
+                "message": "SmartHome Alerts Service v2 (Auto-Synced via GitOps)",
                 "variant": STU_VARIANT,
                 "student_id": STU_ID,
                 "port": PORT,
